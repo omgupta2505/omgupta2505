@@ -55,7 +55,7 @@
 | JanSetu | Civic Issue Management |
 | DSA Loan Management System | Enterprise Software & ERP |
 | FastMCP Integration with Frappe | AI Integration & REST APIs |
-| Sales Data Analysis | Data Analytics |
+
 
 ## 🏆 Certifications
 
